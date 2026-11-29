@@ -67,7 +67,7 @@ flowchart RL
 - **눈소리 (Nunsori)**: **눈** + **소리**. 눈으로 보는 것과 귀로 듣는 것을 함께 인덱싱합니다. NUNSORI. [자세히](https://github.com/sonanjip/nunsori/blob/main/README.ko.md#이름의-뜻)
 - **조각보 (Jogakbo)**: **조각** + **보**. 자투리 천을 이어 만든 보자기처럼, 웹페이지·영상·녹음·메모 조각을 이어 노트로 모읍니다. JOGAKBO. [자세히](https://github.com/sonanjip/jogakbo/blob/main/README.ko.md#이름의-뜻)
 - **말벗다리 (Malbotdari)**: 이야기 상대 **말벗** + 앱을 잇는 **다리**. 대화하는 비서이면서 다른 앱으로 건너가 답을 찾아옵니다. MALBOT + DARI. [자세히](https://github.com/sonanjip/malbotdari/blob/main/README.ko.md#이름의-뜻)
-- **소리체 (Soriche)**: 알림이 울리는 **소리** + 가루를 거르는 **체**. 부엌의 체처럼 필요한 것은 통과시키고 나머지는 걸러냅니다. [자세히](https://github.com/sonanjip/soriche/blob/main/README.ko.md#이름의-뜻)
+- **소리체 (Soriche)**: 알림이 울리는 **소리** + 가루를 거르는 **체**. 부엌의 체처럼 필요한 것은 통과시키고 나머지는 걸러냅니다. *나를 배워, 알림을 거르다.* SORICHE: **S**mart **O**n-device **R**ules for **I**ntelligent **C**lassification and **H**istory of **E**vents. [자세히](https://github.com/sonanjip/soriche/blob/main/README.ko.md#이름의-뜻)
 - **도란고리 (Dorangori)**: 조용하고 다정하게 이야기하는 **도란도란** + 연결과 둥근 형태를 뜻하는 **고리**. 청록색과 살구색 고리가 서로 얽힌 아이콘은 워치와 폰을 잇습니다.
 
 **설치**: 온돌샘을 먼저 설치하고, 원하는 앱을 추가하세요. APK는 각 레포의 Releases에 있습니다(소리체는 아직 릴리스가 없어 소스에서 빌드합니다)(폰: Android 10 이상, arm64; 워치: Wear OS 3 이상). 앱들은 같은 키로 서명되어 직접 연결됩니다. 도란고리는 서명 인증서가 일치하는 폰용·Wear용 APK를 모두 설치하세요. 삼성 실물 기기는 기존 Galaxy Wearable 앱으로 페어링하며, Pixel Watch 앱은 에뮬레이터 설정용입니다. 워치의 Wi-Fi ADB 사이드로드 방법은 [도란고리 레포](https://github.com/sonanjip/dorangori)에 있습니다.
